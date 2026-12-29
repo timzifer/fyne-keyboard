@@ -2,6 +2,9 @@
 
 [![CI](https://github.com/timzifer/fyne-keyboard/actions/workflows/ci.yml/badge.svg)](https://github.com/timzifer/fyne-keyboard/actions/workflows/ci.yml)
 [![Go Reference](https://pkg.go.dev/badge/github.com/timzifer/fyne-keyboard.svg)](https://pkg.go.dev/github.com/timzifer/fyne-keyboard)
+[![Release](https://img.shields.io/github/v/release/timzifer/fyne-keyboard?sort=semver)](https://github.com/timzifer/fyne-keyboard/releases)
+[![Go version](https://img.shields.io/github/go-mod/go-version/timzifer/fyne-keyboard)](go.mod)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 An on screen keyboard for [Fyne](https://fyne.io) applications — for desktops
 without a hardware keyboard, touch panels and kiosks.
